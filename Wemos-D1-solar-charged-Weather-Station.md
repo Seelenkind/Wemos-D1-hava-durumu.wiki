@@ -1,4 +1,5 @@
-/*
+/************************************************************
+
   3.7 V Lipo at 3.3 V NodeMCU / VCC UV Sensor / VCC BME 280
 
   GND Lipo at GND NodemCU / GND UV Sensor / GND BME 280
@@ -13,7 +14,7 @@
 
   change in library Adafruit_BME280.h default adress >>> #define BME280_ADDRESS (0x77) in >>> #define BME280_ADDRESS (0x76)
 
-*/
+***************************************************************/
 
 ![](https://github.com/Seelenkind/Wemos-D1-hava-durumu/blob/main/resimler/1.jpg)
 
